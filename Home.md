@@ -2,4 +2,4 @@ Welcome to the laravel-bundler wiki!
 
 
 ### Recipes
-* OS Notification
+Check the Recipes from sidebar on right.
