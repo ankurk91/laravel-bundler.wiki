@@ -9,7 +9,7 @@ yarn add --dev vue-template-compiler
 ```
 ### Update your `webpack.config.js`
 You no need to adjust anything here. 
-All required loaders and plugin are comes pre-configured.
+All required loaders and plugin comes pre-configured.
 
 ### Notes
 * Your styles from vue SFC will be extracted and merged with the main `app.css`.
