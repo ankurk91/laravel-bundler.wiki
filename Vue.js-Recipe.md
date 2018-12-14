@@ -2,7 +2,7 @@
 ```
 yarn add vue
 ```
-::warning: `vue` and `vue-template-compiler` version should be same. 
+:warning: `vue` and `vue-template-compiler` version should be same. 
 If you get an error regarding versions, you can install `vue-template-compiler` in your project to match the versions.
 ```
 yarn add --dev vue-template-compiler
