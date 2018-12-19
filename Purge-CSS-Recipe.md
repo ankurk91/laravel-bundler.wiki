@@ -24,7 +24,7 @@ const PurgeCSSPlugin = require('purgecss-webpack-plugin');
 const PurgeCSSOptions = require('laravel-bundler/recipe/purgeCss/options');
 
 // Modify the options as per your needs
-//PurgeCssOptions.whitelistPatterns.push('you-css-class')
+PurgeCssOptions.whitelistPatterns.push('you-css-class')
 
 module.exports = require('laravel-bundler')({
     entry: {
