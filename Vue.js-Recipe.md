@@ -1,12 +1,8 @@
 ### Install required dependencies
 ```
-yarn add vue
+yarn add vue vue-template-compiler
 ```
-:warning: `vue` and `vue-template-compiler` version should be same. 
-If you get an error regarding versions, you can install `vue-template-compiler` in your project to match the versions.
-```
-yarn add --dev vue-template-compiler
-```
+:warning: `vue` and `vue-template-compiler` versions should be same. 
 ### Update your `webpack.config.js`
 You no need to adjust anything here. 
 All required loaders and plugin comes pre-configured.
