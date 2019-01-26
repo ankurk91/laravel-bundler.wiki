@@ -1,12 +1,12 @@
-Babel loader and `@babel/preset-env` is already configured for you.
+Babel loader with `@babel/preset-env` is already configured for you.
 
-In order to override default configuration; you can create your own babel config file on project root.
+In order to override default configuration; you can create your own config file on project root.
 File name can one of `.babelrc`, `.babelrc.js`, `babel.config.js`
 
-Laravel Bunlder will skip its default babel config and `babel-loader` should pick right configuration automatically.
+Laravel Bunlder will skip its default config and should pick right configuration automatically.
 
 
-The default babel config looks like this - `babel.config.js`
+The default config looks like this - `babel.config.js`
 ```js
 module.exports = {
   presets: [
