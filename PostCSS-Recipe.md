@@ -1,4 +1,4 @@
-PostCSS loader is already configure with `autoprefixer` and `css-nano`.
+[PostCSS](https://github.com/postcss/postcss) loader is already configure with `autoprefixer` and `cssnano`.
 
 In order to override default configuration; you can create your own PostCSS config file on project root. 
 File name can one of `.postcssrc`, `.postcssrc.json`, `.postcssrc.js`, `postcss.config.js`
