@@ -42,7 +42,11 @@ Add the plugin to babel config -
 Then in your code, you can import components like this
 ```js
 // app.js
-const  UsersList = () => import(/* webpackChunkName: "chunks/user-list" */ './Components/UsersList.vue'),
+// Good old Regular component
+import UserProfile from './Components/UserProfile.vue';
+
+// Dynamic component
+const  UsersList = () => import(/* webpackChunkName: "chunks/user-list" */ './Components/UsersList.vue');
 ```
 That's it. 
 Your component will extracted to `public/js/chunks/` as a separate file and will be loaded only when required.
