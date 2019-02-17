@@ -19,7 +19,7 @@ module.exports = {
         useBuiltIns: false,
         targets: {
           // https://browserl.ist/?q=%3E+1%25%2C+not+IE+11
-          browsers: ['> 1%', 'not IE 11']
+          // browsers: ['> 1%', 'not IE 11']
         }
       }
     ]
