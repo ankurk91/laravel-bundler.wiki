@@ -10,7 +10,7 @@ The default config looks like this - `postcss.config.js`
 module.exports = {
   plugins: [
     require('autoprefixer')({
-      browsers: ['> 1%', 'not IE 11']
+      // browsers: ['> 1%', 'not IE 11']
     }),
     require('cssnano')({
       preset: [
