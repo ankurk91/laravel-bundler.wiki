@@ -3,7 +3,7 @@ Babel loader with `@babel/preset-env` is already configured for you.
 In order to override default configuration; you can create your own config file on project root.
 File name can one of `.babelrc`, `.babelrc.js`, `babel.config.js`
 
-Laravel Bunlder will skip its default config and should pick right configuration automatically.
+Laravel Bundler will skip its default config and should pick right configuration automatically.
 
 
 The default config looks like this - `babel.config.js`
