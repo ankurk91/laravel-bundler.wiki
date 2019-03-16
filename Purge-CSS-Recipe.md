@@ -1,3 +1,5 @@
+⚠️ This recipe will be removed from v0.10.0
+
 ### Install dependencies
 ```
 yarn add --dev purgecss-webpack-plugin glob-all
