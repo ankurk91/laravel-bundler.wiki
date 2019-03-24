@@ -1,5 +1,3 @@
-**You can always pass your custom webpack configs.**
-
 * You can pass any valid configuration, see available webpack [configs](https://webpack.js.org/configuration/).
 * Larevel Bundler is using [webpack-merge](https://github.com/survivejs/webpack-merge) smart strategy to merge various configurations.
 
