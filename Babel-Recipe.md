@@ -1,7 +1,7 @@
 Babel loader with `@babel/preset-env` is already configured for you.
 
 In order to override default configuration; you can create your own config file on project root.
-File name can one of `.babelrc`, `.babelrc.js`, `babel.config.js`
+File name can be one of `.babelrc`, `.babelrc.js`, `babel.config.js`
 
 Laravel Bundler will skip its default config and should pick right configuration automatically.
 
@@ -30,7 +30,7 @@ module.exports = {
 
 
 ### Dynamic Imports
-[Dynamic imports](https://webpack.js.org/guides/code-splitting/#dynamic-imports) (Async Components in Vue) is not enabled by default. Follow these steps in order to enable this feature.
+[Dynamic imports](https://webpack.js.org/guides/code-splitting/#dynamic-imports) (Async Components in Vue) is not enabled by default. Follow these steps to enable this feature.
 ```
 yarn add @babel/plugin-syntax-dynamic-import --dev
 ```
