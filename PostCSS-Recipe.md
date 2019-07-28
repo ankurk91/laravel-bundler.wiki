@@ -3,7 +3,7 @@
 In order to override default configuration; you can create your own PostCSS config file on project root. 
 File name can be one of `.postcssrc`, `.postcssrc.json`, `.postcssrc.js`, `postcss.config.js`
 
-Laravel Bunlder will skip its default config and should pick right configuration automatically.
+Laravel bundler will skip its default config and should pick right configuration automatically.
 
 The default config looks like this - `postcss.config.js`
 ```js
