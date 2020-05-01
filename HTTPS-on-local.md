@@ -3,8 +3,8 @@ You want to have a local Laravel application running on HTTPS and you want to ta
 ### Steps
 * Generate fake certificates with a tool like [mkcert](https://github.com/FiloSottile/mkcert)
 * Update your virtual host configurations with generated files
-* Put those files in `./storage` folder
-* Update your `package.json` like this:
+* Put those files in project's `./storage` folder 
+* Add one more script in your `package.json` like this:
 ```json
 "scripts": {
     "hot:https": "npm run hot -- --https --cert=./storage/localhost.pem --key=./storage/localhost-key.pem"
