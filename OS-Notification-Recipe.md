@@ -9,7 +9,7 @@ module.exports = require('laravel-bundler')({
     app: './resources/js/app.js',
   },
 },
-require('laravel-bundler/recipe/notifications')
+require('laravel-bundler/src/recipes/notifications')
 );
 ```
 You are done.
