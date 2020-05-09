@@ -13,6 +13,6 @@ module.exports = require('laravel-bundler')({
       app: './resources/js/index.ts',
     }
   },
-  require('../src/recipes/typescript.js')
+  require('laravel-bundler/src/recipes/typescript.js')
 );
 ```
