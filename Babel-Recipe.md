@@ -28,25 +28,3 @@ module.exports = {
 }
 ```
 
-
-### Dynamic Imports
-[Dynamic imports](https://webpack.js.org/guides/code-splitting/#dynamic-imports) (Async Components in Vue) is not enabled by default. Follow these steps to enable this feature.
-```
-yarn add @babel/plugin-syntax-dynamic-import --dev
-```
-Create a `babel.config.js` in your project and paste the content from above example.
-Add the plugin to babel config -
-```js
-  plugins: ["@babel/plugin-syntax-dynamic-import"],
-```
-Then in your code, you can import components like this
-```js
-// app.js
-// Good old Regular component
-import UserProfile from './Components/UserProfile.vue';
-
-// Dynamic component
-const  UsersList = () => import(/* webpackChunkName: "chunks/user-list" */ './Components/UsersList.vue');
-```
-That's it. 
-Your component will extracted to `public/js/chunks/` as a separate file and will be loaded only when required.
